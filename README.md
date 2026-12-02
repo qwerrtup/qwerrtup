@@ -25,7 +25,7 @@ src="https://github.com/qwerrtup/qwerrtup/blob/7bab020cbb07ff2f608c1495a3f4f98df
 <img 
 src="https://github.com/qwerrtup/qwerrtup/blob/6d4b12d4170be5e343f68929b06c6dd34e679ed7/%D0%91%D0%B5%D0%B7%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F717_20261202183114.png">
 </p>
-
+<p align="center">
 
 <img 
 src="https://github.com/qwerrtup/qwerrtup/blob/6b42b0e52e5f4eaf920b3ff5a99dafee899580f7/9fd6be83bc691d3c32f91de31486428e.gif">
