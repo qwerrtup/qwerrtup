@@ -3,6 +3,10 @@
 <p align="center">
   <img src="https://github.com/ttoshka/ttoshka/blob/88cbcb1030efcd16ecda6ec723c7ff8531e07432/1d8f77641956eb06efcf019949d38e87.jpg">
 </p>
+    <img src="https://github.com/qwerrtup/qwerrtup/blob/7c692a3c260d30d4b9cf6e611fd6a49e029ee773/7463d78d184c43bb878ee9b63d5e8652.gif">
+</p>
+    
 <p align="center">
   <img src="https://github.com/ttoshka/ttoshka/blob/02f83da67d293c6a5d616567255a814de2fe512c/%D0%91%D0%B5%D0%B7%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F709_20261202172606.png">
 </p>
+<p align="center">
