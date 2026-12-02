@@ -1,4 +1,4 @@
-<div align="center"> <img src="https://komarev.com/ghpvc/?username=teatiime&label=(◞⸝⸝◟)&color=000000&style=plastic&base=1000" />
+за<div align="center"> <img src="https://komarev.com/ghpvc/?username=teatiime&label=(◞⸝⸝◟)&color=000000&style=plastic&base=1000" />
   <div align="center"> <img src="https://file.garden/aM35nctJ4WLiRF2O/Untitled187_20261028191246.png" />
 <p align="center">
   <img src="https://github.com/ttoshka/ttoshka/blob/88cbcb1030efcd16ecda6ec723c7ff8531e07432/1d8f77641956eb06efcf019949d38e87.jpg">
@@ -28,8 +28,10 @@ src="https://github.com/qwerrtup/qwerrtup/blob/6d4b12d4170be5e343f68929b06c6dd34
 
 <img 
 src="https://github.com/qwerrtup/qwerrtup/blob/6b42b0e52e5f4eaf920b3ff5a99dafee899580f7/9fd6be83bc691d3c32f91de31486428e.gif">
+
+</p>
+<sic align="center"> <img src="https://file.garden/aM35nctJ4WLiRF2O/Untitled187_20261028191243.png" />
+
 <p align="center">
 <a href="https://visitorbadge.io//status?path=https%3A%2F%2Fgithub.com%2Fnrciist"><img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fnrciist&label=%E2%99%A1&labelColor=%23f0b354&countColor=%23f1f1f1&style=flat-square" /></a>
   
-</p>
-<sic align="center"> <img src="https://file.garden/aM35nctJ4WLiRF2O/Untitled187_20261028191243.png" />
