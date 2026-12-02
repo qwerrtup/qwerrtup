@@ -25,11 +25,11 @@ src="https://github.com/qwerrtup/qwerrtup/blob/7bab020cbb07ff2f608c1495a3f4f98df
 <img 
 src="https://github.com/qwerrtup/qwerrtup/blob/6d4b12d4170be5e343f68929b06c6dd34e679ed7/%D0%91%D0%B5%D0%B7%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F717_20261202183114.png">
 </p>
-<p align="center">
-<a href="https://visitorbadge.io//status?path=https%3A%2F%2Fgithub.com%2Fnrciist"><img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fnrciist&label=%E2%99%A1&labelColor=%23f0b354&countColor=%23f1f1f1&style=flat-square" /></a>
-  
 
 <img 
 src="https://github.com/qwerrtup/qwerrtup/blob/6b42b0e52e5f4eaf920b3ff5a99dafee899580f7/9fd6be83bc691d3c32f91de31486428e.gif">
+<p align="center">
+<a href="https://visitorbadge.io//status?path=https%3A%2F%2Fgithub.com%2Fnrciist"><img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fnrciist&label=%E2%99%A1&labelColor=%23f0b354&countColor=%23f1f1f1&style=flat-square" /></a>
+  
 </p>
 <sic align="center"> <img src="https://file.garden/aM35nctJ4WLiRF2O/Untitled187_20261028191243.png" />
