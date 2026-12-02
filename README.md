@@ -23,6 +23,6 @@ src="https://github.com/qwerrtup/qwerrtup/blob/7bab020cbb07ff2f608c1495a3f4f98df
 </p>
 
 <img 
-src="https://github.com/qwerrtup/qwerrtup/blob/e8f10291deba42576e90eaadbb169f7a78767082/90f659ac33e697b2cf20084a8fd94b52.gif">
+src="https://github.com/qwerrtup/qwerrtup/blob/6b42b0e52e5f4eaf920b3ff5a99dafee899580f7/9fd6be83bc691d3c32f91de31486428e.gif">
 </p>
 
