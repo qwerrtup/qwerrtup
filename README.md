@@ -30,3 +30,4 @@ src="https://github.com/qwerrtup/qwerrtup/blob/6d4b12d4170be5e343f68929b06c6dd34
 <img 
 src="https://github.com/qwerrtup/qwerrtup/blob/6b42b0e52e5f4eaf920b3ff5a99dafee899580f7/9fd6be83bc691d3c32f91de31486428e.gif">
 </p>
+<sic align="center"> <img src="https://file.garden/aM35nctJ4WLiRF2O/Untitled187_20261028191243.png" />
