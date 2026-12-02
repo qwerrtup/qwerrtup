@@ -9,5 +9,17 @@
 <p align="center">
   <img src="https://github.com/ttoshka/ttoshka/blob/02f83da67d293c6a5d616567255a814de2fe512c/%D0%91%D0%B5%D0%B7%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F709_20261202172606.png">
 </p> <p align="center"> <img src="https://github.com/qwerrtup/qwerrtup/blob/0d3f17a5e5970468f01f51a7666cbf30e7eb022a/ab4cb1aba5a2e59211a4ec0fcbb49ec3.gif"></p>
-<img src="https://github.com/qwerrtup/qwerrtup/blob/7bab020cbb07ff2f608c1495a3f4f98df233c7a8/%D0%91%D0%B5%D0%B7%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F711_20261202175659.png">
+
+
+
+
+<img src="https://github.com/qwerrtup/qwerrtup/blob/d714512fe89739d0b6f3c6b4bafff2eda0ef7842/fa1427d280b431afea5118a2b198f35f.gif">
+</p>
+
+
+
+
+
+<img 
+src="https://github.com/qwerrtup/qwerrtup/blob/7bab020cbb07ff2f608c1495a3f4f98df233c7a8/%D0%91%D0%B5%D0%B7%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F711_20261202175659.png">
 </p>
