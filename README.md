@@ -3,7 +3,7 @@
 <p align="center">
   <img src="https://github.com/ttoshka/ttoshka/blob/88cbcb1030efcd16ecda6ec723c7ff8531e07432/1d8f77641956eb06efcf019949d38e87.jpg">
 </p>
-    <img src="https://github.com/qwerrtup/qwerrtup/blob/7c692a3c260d30d4b9cf6e611fd6a49e029ee773/7463d78d184c43bb878ee9b63d5e8652.gif">
+    <img src="https://github.com/qwerrtup/qwerrtup/blob/d73d2c338a3db54fb9585f81587261b15e9c01cc/5d9ec9f98450ca4ee9c573c0d888f1a2.gif">
 </p>
     
 <p align="center">
