@@ -21,3 +21,8 @@ hi.!! My name is Sasha. I'm 15 years old and...I'm looking for friends!! I would
 <img 
 src="https://github.com/qwerrtup/qwerrtup/blob/7bab020cbb07ff2f608c1495a3f4f98df233c7a8/%D0%91%D0%B5%D0%B7%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F711_20261202175659.png">
 </p>
+
+<img 
+src="https://github.com/qwerrtup/qwerrtup/blob/e8f10291deba42576e90eaadbb169f7a78767082/90f659ac33e697b2cf20084a8fd94b52.gif">
+</p>
+
