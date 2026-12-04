@@ -14,11 +14,11 @@
  
   <img src="https://github.com/qwerrtup/qwerrtup/blob/d73d2c338a3db54fb9585f81587261b15e9c01cc/5d9ec9f98450ca4ee9c573c0d888f1a2.gif">
 </p>
-
+——————————————————————————————————————————————————————————————————————
 hi.!! My name is Kesha. I'm 15 years old and...I'm looking for friends!! I would be very happy to meet someone :3 I would like to preferably find friends in the Squid Game fandom :_ Please write me a private message. If I don't answer, I'm sleeping or busy. Always AFK. !!
+——————————————————————————————————————————————————————————————————————
     
 </p> <p align="center"> <img src="https://github.com/qwerrtup/qwerrtup/blob/0d3f17a5e5970468f01f51a7666cbf30e7eb022a/ab4cb1aba5a2e59211a4ec0fcbb49ec3.gif"></p>
-
 
 
 
