@@ -1,4 +1,4 @@
-<div align="center"> <img src="https://komarev.com/ghpvc/?username=teatiime&label=(◞⸝⸝◟)&color=000000&style=plastic&base=1000" /
+<div align="center"> <img src="https://komarev.com/ghpvc/?username=teatiime&label=(◞⸝⸝◟)&color=000000&style=plastic&base=1000" />
 
   <img width="300" height="300" alt="tumblr_859232843389c0d12f58e34dfc055a84_4243c3a6_75" src="https://github.com/qwerrtup/qwerrtup/blob/8229877f3a7c42344acbe4600e848debcd504b71/%D0%91%D0%B5%D0%B7%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F717_20261204201612.png" /><
 
