@@ -4,7 +4,7 @@
   <img src="https://github.com/ttoshka/ttoshka/blob/88cbcb1030efcd16ecda6ec723c7ff8531e07432/1d8f77641956eb06efcf019949d38e87.jpg">
 </p>
 
-<img width="70" height="60" alt="tumblr_859232843389c0d12f58e34dfc055a84_4243c3a6_75" src="https://github.com/qwerrtup/qwerrtup/blob/dd5c9de25c9335de2741a22d75ea6a80d91c3111/652e9ae4c5fc99cf9a0503470e51979c.gif" /> . !!⠀<img width="50" height="50" alt="tumblr_859232843389c0d12f58e34dfc055a84_4243c3a6_75" src="https://github.com/qwerrtup/qwerrtup/blob/dd5c9de25c9335de2741a22d75ea6a80d91c3111/642cb0b1753374e5b9f4bd5bf434f612.gif" /> . !!
+<img width="70" height="70" alt="tumblr_859232843389c0d12f58e34dfc055a84_4243c3a6_75" src="https://github.com/qwerrtup/qwerrtup/blob/dd5c9de25c9335de2741a22d75ea6a80d91c3111/652e9ae4c5fc99cf9a0503470e51979c.gif" /> . !!⠀<img width="50" height="50" alt="tumblr_859232843389c0d12f58e34dfc055a84_4243c3a6_75" src="https://github.com/qwerrtup/qwerrtup/blob/dd5c9de25c9335de2741a22d75ea6a80d91c3111/642cb0b1753374e5b9f4bd5bf434f612.gif" /> . !!
 
 
 
