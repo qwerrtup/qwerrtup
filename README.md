@@ -16,7 +16,7 @@
 </p>
 
 
-————————————————————————————————————
+———————————————————————————————————— <img width="100" height="100" alt="tumblr_859232843389c0d12f58e34dfc055a84_4243c3a6_75" src="https://github.com/qwerrtup/qwerrtup/blob/dd5c9de25c9335de2741a22d75ea6a80d91c3111/652e9ae4c5fc99cf9a0503470e51979c.gif" />
 
 
 hi.!! My name is Kesha. I'm 15 years old and...I'm looking for friends!! I would be very happy to meet someone :3 I would like to preferably find friends in the Squid Game fandom :_ Please write me a private message. If I don't answer, I'm sleeping or busy. Always AFK. !!
