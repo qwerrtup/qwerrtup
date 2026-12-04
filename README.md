@@ -16,7 +16,7 @@
 </p>
 
 
-———————————————————————————————————— <img width="100" height="100" alt="tumblr_859232843389c0d12f58e34dfc055a84_4243c3a6_75" src="https://github.com/qwerrtup/qwerrtup/blob/70a2f086b1bccc2fe70f37d1f1db987f21f7279f/e7510229f5f4ac17eb95ce8947aa03c3.gif" />
+<img width="100" height="100" alt="tumblr_859232843389c0d12f58e34dfc055a84_4243c3a6_75" src="https://github.com/qwerrtup/qwerrtup/blob/0d0b62c21fbde1a77e53d0540f2beb00f3470e93/41572856c04beb660dc5dc19c44d7fae.gif" />———————————————————————————————————— <img width="100" height="100" alt="tumblr_859232843389c0d12f58e34dfc055a84_4243c3a6_75" src="https://github.com/qwerrtup/qwerrtup/blob/d03d0eaec538d712b47c37c04674626e335faacd/5146ec5cb0052c79642df46d23c8a3c3.gif" />
 
 
 hi.!! My name is Kesha. I'm 15 years old and...I'm looking for friends!! I would be very happy to meet someone :3 I would like to preferably find friends in the Squid Game fandom :_ Please write me a private message. If I don't answer, I'm sleeping or busy. Always AFK. !!
