@@ -1,5 +1,5 @@
 <div align="center"> <img src="https://komarev.com/ghpvc/?username=teatiime&label=(◞⸝⸝◟)&color=000000&style=plastic&base=1000" />
-<img src="https://github.com/qwerrtup/qwerrtup/blob/d73d2c338a3db54fb9585f81587261b15e9c01cc/5d9ec9f98450ca4ee9c573c0d888f1a2.gif">
+<img src="https://github.com/qwerrtup/qwerrtup/blob/8229877f3a7c42344acbe4600e848debcd504b71/%D0%91%D0%B5%D0%B7%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F717_20261204201612.png">
 </p>
 
 
