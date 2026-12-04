@@ -3,7 +3,16 @@
 <p align="center">
   <img src="https://github.com/ttoshka/ttoshka/blob/88cbcb1030efcd16ecda6ec723c7ff8531e07432/1d8f77641956eb06efcf019949d38e87.jpg">
 </p>
-    <img src="https://github.com/qwerrtup/qwerrtup/blob/d73d2c338a3db54fb9585f81587261b15e9c01cc/5d9ec9f98450ca4ee9c573c0d888f1a2.gif">
+
+<img width="70" height="60" alt="tumblr_859232843389c0d12f58e34dfc055a84_4243c3a6_75" src="https://github.com/qwerrtup/qwerrtup/blob/dd5c9de25c9335de2741a22d75ea6a80d91c3111/652e9ae4c5fc99cf9a0503470e51979c.gif" /> . !!⠀<img width="50" height="50" alt="tumblr_859232843389c0d12f58e34dfc055a84_4243c3a6_75" src="https://github.com/qwerrtup/qwerrtup/blob/dd5c9de25c9335de2741a22d75ea6a80d91c3111/642cb0b1753374e5b9f4bd5bf434f612.gif" /> . !!
+
+
+
+
+
+
+ 
+  <img src="https://github.com/qwerrtup/qwerrtup/blob/d73d2c338a3db54fb9585f81587261b15e9c01cc/5d9ec9f98450ca4ee9c573c0d888f1a2.gif">
 </p>
 
 hi.!! My name is Kesha. I'm 15 years old and...I'm looking for friends!! I would be very happy to meet someone :3 I would like to preferably find friends in the Squid Game fandom :_ Please write me a private message. If I don't answer, I'm sleeping or busy. Always AFK. !!
