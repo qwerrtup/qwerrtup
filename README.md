@@ -1,8 +1,7 @@
 <div align="center"> <img src="https://komarev.com/ghpvc/?username=teatiime&label=(◞⸝⸝◟)&color=000000&style=plastic&base=1000" />
   <div align="center"> <img src="https://file.garden/aM35nctJ4WLiRF2O/Untitled187_20261028191246.png" />
 <p align="center">
-  <img src="https://github.com/ttoshka/ttoshka/blob/88cbcb1030efcd16ecda6ec723c7ff8531e07432/1d8f77641956eb06efcf019949d38e87.jpg">
-</p>
+  <img width="200" height="200" alt="tumblr_859232843389c0d12f58e34dfc055a84_4243c3a6_75" src="https://github.com/qwerrtup/qwerrtup/blob/dda2c2afe2803e65fb8b4ee715c295d16cd48653/7897cd3e0d65f3661c65c9acc4325877.jpg" /><img width="100" height="100" alt="tumblr_859232843389c0d12f58e34dfc055a84_4243c3a6_75" src="https://github.com/qwerrtup/qwerrtup/blob/dda2c2afe2803e65fb8b4ee715c295d16cd48653/4bb140118d8fb17324ee594402f1dd01.jpg" />
 
 <img width="150" height="150" alt="tumblr_859232843389c0d12f58e34dfc055a84_4243c3a6_75" src="https://github.com/qwerrtup/qwerrtup/blob/dd5c9de25c9335de2741a22d75ea6a80d91c3111/652e9ae4c5fc99cf9a0503470e51979c.gif" /> . !!⠀<img width="120" height="120" alt="tumblr_859232843389c0d12f58e34dfc055a84_4243c3a6_75" src="https://github.com/qwerrtup/qwerrtup/blob/dd5c9de25c9335de2741a22d75ea6a80d91c3111/642cb0b1753374e5b9f4bd5bf434f612.gif" /> . !!
 
