@@ -32,8 +32,6 @@ src="https://github.com/qwerrtup/qwerrtup/blob/7bab020cbb07ff2f608c1495a3f4f98df
 </p>
 <p align="center">
 
-<img width="100" height="100" alt="tumblr_859232843389c0d12f58e34dfc055a84_4243c3a6_75" src="https://github.com/qwerrtup/qwerrtup/blob/dd5c9de25c9335de2741a22d75ea6a80d91c3111/652e9ae4c5fc99cf9a0503470e51979c.gif" />⠀<img width="100" height="100" alt="tumblr_859232843389c0d12f58e34dfc055a84_4243c3a6_75" src="https://github.com/qwerrtup/qwerrtup/blob/fc57469208b75c25c02d1d08cc16b56d6ca28738/af89de4193ba86a9231568233735dcc2.jpg" /><img width="100" height="100" alt="tumblr_859232843389c0d12f58e34dfc055a84_4243c3a6_75" src="https://github.com/qwerrtup/qwerrtup/blob/fc57469208b75c25c02d1d08cc16b56d6ca28738/fc84ffcdb4429e173c32ecfda8355a6b.jpg" />⠀<img width="100" height="100" alt="tumblr_859232843389c0d12f58e34dfc055a84_4243c3a6_75" src="https://github.com/qwerrtup/qwerrtup/blob/fc57469208b75c25c02d1d08cc16b56d6ca28738/fc84ffcdb4429e173c32ecfda8355a6b.jpg" />
-  
 </p>
 
 <img 
