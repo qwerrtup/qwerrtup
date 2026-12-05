@@ -48,6 +48,8 @@ src="https://github.com/qwerrtup/qwerrtup/blob/6b42b0e52e5f4eaf920b3ff5a99dafee8
 
 </p>
 <sic align="center"> <img src="https://file.garden/aM35nctJ4WLiRF2O/Untitled187_20261028191243.png" />
+
+ 
 _____________________________________
  
 𝘬𝘪𝘯𝘯 𝘭𝘪𝘴𝘵 :
