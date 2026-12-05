@@ -58,7 +58,7 @@ _____________________________________
 
 !! . 𝘴𝘰𝘭𝘥𝘪𝘦𝘳 𝘣𝘰𝘺 [𝘵𝘩𝘦 𝘣𝘰𝘺𝘴]
 
-!! . 𝘏𝘢𝘯𝘯𝘪𝘣𝘢𝘭 𝘓𝘦𝘤𝘵𝘦𝘳 [𝘩𝘢𝘯𝘯𝘪𝘣𝘢𝘭] <img width="60" height="60" alt="tumblr_859232843389c0d12f58e34dfc055a84_4243c3a6_75" src="https://github.com/qwerrtup/qwerrtup/blob/0e639b89bce90e7bae08d670254a17c27b614622/4c9c8aa1bc313220979ab4f264a70040.gif" />
+ <img width="50" height="50" alt="tumblr_859232843389c0d12f58e34dfc055a84_4243c3a6_75" src="https://github.com/qwerrtup/qwerrtup/blob/0e639b89bce90e7bae08d670254a17c27b614622/4c9c8aa1bc313220979ab4f264a70040.gif" />  !! . 𝘏𝘢𝘯𝘯𝘪𝘣𝘢𝘭 𝘓𝘦𝘤𝘵𝘦𝘳 [𝘩𝘢𝘯𝘯𝘪𝘣𝘢𝘭]
 
 !! .𝘢𝘴𝘩𝘭𝘦𝘺 [𝘵𝘩𝘦 𝘤𝘰𝘧𝘧𝘪𝘯 𝘰𝘧 𝘢𝘯𝘥𝘺 𝘢𝘯𝘥 𝘭𝘦𝘺𝘭𝘦𝘺]
 
