@@ -2,9 +2,7 @@
 
  <img width="100" height="100" alt="tumblr_859232843389c0d12f58e34dfc055a84_4243c3a6_75" src="https://github.com/qwerrtup/qwerrtup/blob/bce6445d47b7f5aed7aba8b64d0aa8b24e2dd2f9/fd42f7e56b2a603b80fe9b9b5f44aa2b.gif" /> <img width="600" height="600" alt="tumblr_859232843389c0d12f58e34dfc055a84_4243c3a6_75" src="https://github.com/qwerrtup/qwerrtup/blob/382f27586c36cee87346f50331e7e1d8bf85847a/ezgif.com-video-to-gif-converter%20(1).gif" /> <img width="100" height="100" alt="tumblr_859232843389c0d12f58e34dfc055a84_4243c3a6_75" src="https://github.com/qwerrtup/qwerrtup/blob/bce6445d47b7f5aed7aba8b64d0aa8b24e2dd2f9/fd42f7e56b2a603b80fe9b9b5f44aa2b.gif" />
 
-<p align="center">
-  <img width="400" height="400" alt="tumblr_859232843389c0d12f58e34dfc055a84_4243c3a6_75" src="https://github.com/qwerrtup/qwerrtup/blob/dda2c2afe2803e65fb8b4ee715c295d16cd48653/7897cd3e0d65f3661c65c9acc4325877.jpg" /><img width="400" height="400" alt="tumblr_859232843389c0d12f58e34dfc055a84_4243c3a6_75" src="https://github.com/qwerrtup/qwerrtup/blob/dda2c2afe2803e65fb8b4ee715c295d16cd48653/4bb140118d8fb17324ee594402f1dd01.jpg" />
-  
+
 _______________________________________
   
 <img width="150" height="150" alt="tumblr_859232843389c0d12f58e34dfc055a84_4243c3a6_75" src="https://github.com/qwerrtup/qwerrtup/blob/dd5c9de25c9335de2741a22d75ea6a80d91c3111/652e9ae4c5fc99cf9a0503470e51979c.gif" /> . !!⠀<img width="120" height="120" alt="tumblr_859232843389c0d12f58e34dfc055a84_4243c3a6_75" src="https://github.com/qwerrtup/qwerrtup/blob/dd5c9de25c9335de2741a22d75ea6a80d91c3111/642cb0b1753374e5b9f4bd5bf434f612.gif" /> . !!
