@@ -26,8 +26,8 @@ hi.!! My name is Kesha. I'm 15 years old and...I'm looking for friends!! I would
 
 
 ————————————————————————————————————
-    
-</p> <p align="center"> <img src="https://github.com/qwerrtup/qwerrtup/blob/0d3f17a5e5970468f01f51a7666cbf30e7eb022a/ab4cb1aba5a2e59211a4ec0fcbb49ec3.gif"></p>
+ <img width="70" height="70" alt="tumblr_859232843389c0d12f58e34dfc055a84_4243c3a6_75" src="https://github.com/qwerrtup/qwerrtup/blob/cc117e31ed5d875b0a5447a02358a6922eacaffd/383837db36810b390e6a1d01409dd8f4.gif" />   
+
 
 
 
