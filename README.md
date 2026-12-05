@@ -67,9 +67,14 @@ _____________________________________
  <img width="50" height="50" alt="tumblr_859232843389c0d12f58e34dfc055a84_4243c3a6_75" src="https://github.com/qwerrtup/qwerrtup/blob/8b3ab3ee9a67850bf1d86cf62db9ae445bab4ff5/fe6459654cc40fb583f02ce36f458de3.gif" />!! . 𝘧𝘳𝘦𝘯𝘤𝘩𝘪𝘦 [𝘵𝘩𝘦 𝘣𝘰𝘺𝘴]
 
 ______________________________________
-<p align="center">
-<a href="https://visitorbadge.io//status?path=https%3A%2F%2Fgithub.com%2Fnrciist"><img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fnrciist&label=%E2%99%A1&labelColor=%23f0b354&countColor=%23f1f1f1&style=flat-square" /></a>
+
 
 <p align="center">
   <img width="400" height="400" alt="tumblr_859232843389c0d12f58e34dfc055a84_4243c3a6_75" src="https://github.com/qwerrtup/qwerrtup/blob/dda2c2afe2803e65fb8b4ee715c295d16cd48653/7897cd3e0d65f3661c65c9acc4325877.jpg" /><img width="400" height="400" alt="tumblr_859232843389c0d12f58e34dfc055a84_4243c3a6_75" src="https://github.com/qwerrtup/qwerrtup/blob/dda2c2afe2803e65fb8b4ee715c295d16cd48653/4bb140118d8fb17324ee594402f1dd01.jpg" />
+
   
+
+
+
+<p align="center">
+<a href="https://visitorbadge.io//status?path=https%3A%2F%2Fgithub.com%2Fnrciist"><img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fnrciist&label=%E2%99%A1&labelColor=%23f0b354&countColor=%23f1f1f1&style=flat-square" /></a>
