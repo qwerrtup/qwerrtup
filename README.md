@@ -54,7 +54,7 @@ _____________________________________
  
 𝘬𝘪𝘯𝘯 𝘭𝘪𝘴𝘵 :
  
-!! . 𝘊𝘳𝘰𝘸𝘭𝘦𝘺 [𝘴𝘶𝘱𝘦𝘳𝘯𝘢𝘵𝘶𝘳𝘢𝘭]
+ <img width="60" height="60" alt="tumblr_859232843389c0d12f58e34dfc055a84_4243c3a6_75" src="https://github.com/qwerrtup/qwerrtup/blob/05e3d538d8d26723d13ea26982357f2e65672c19/81f1662c3304e5ca09b6dc7e2674919c.gif" />!! . 𝘊𝘳𝘰𝘸𝘭𝘦𝘺 [𝘴𝘶𝘱𝘦𝘳𝘯𝘢𝘵𝘶𝘳𝘢𝘭]
 
 <img width="50" height="50" alt="tumblr_859232843389c0d12f58e34dfc055a84_4243c3a6_75" src="https://github.com/qwerrtup/qwerrtup/blob/0a9183e86929bb0b1b719f7ead6f7f2b8d3b58f9/5f4d83030f71305579757bbd63ed8fa4.gif"      />!! . 𝘩𝘸𝘢𝘯𝘨 𝘪𝘯 𝘩𝘰 [𝘴𝘲𝘶𝘪𝘥 𝘨𝘢𝘮𝘦]
 
