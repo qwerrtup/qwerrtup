@@ -48,6 +48,15 @@ src="https://github.com/qwerrtup/qwerrtup/blob/6b42b0e52e5f4eaf920b3ff5a99dafee8
 
 </p>
 <sic align="center"> <img src="https://file.garden/aM35nctJ4WLiRF2O/Untitled187_20261028191243.png" />
-
+_____________________________________
+𝘬𝘪𝘯𝘯 𝘭𝘪𝘴𝘵 :
+!! . 𝘊𝘳𝘰𝘸𝘭𝘦𝘺 [𝘴𝘶𝘱𝘦𝘳𝘯𝘢𝘵𝘶𝘳𝘢𝘭]
+!! . 𝘴𝘰𝘯 𝘨𝘪 𝘩𝘶𝘯 [𝘴𝘲𝘶𝘪𝘥 𝘨𝘢𝘮𝘦]
+!! . 𝘴𝘰𝘭𝘥𝘪𝘦𝘳 𝘣𝘰𝘺 [𝘵𝘩𝘦 𝘣𝘰𝘺𝘴]
+!! . 𝘏𝘢𝘯𝘯𝘪𝘣𝘢𝘭 𝘓𝘦𝘤𝘵𝘦𝘳 [𝘩𝘢𝘯𝘯𝘪𝘣𝘢𝘭]
+!! .𝘢𝘴𝘩𝘭𝘦𝘺 [𝘵𝘩𝘦 𝘤𝘰𝘧𝘧𝘪𝘯 𝘰𝘧 𝘢𝘯𝘥𝘺 𝘢𝘯𝘥 𝘭𝘦𝘺𝘭𝘦𝘺]
+!! . 𝘷𝘢𝘴𝘴𝘢𝘨𝘰 [𝘩𝘦𝘭𝘭𝘶𝘷𝘢 𝘣𝘰𝘴𝘴]
+!! . 𝘧𝘳𝘦𝘯𝘤𝘩𝘺 [𝘵𝘩𝘦 𝘣𝘰𝘺𝘴]
+______________________________________
 <p align="center">
 <a href="https://visitorbadge.io//status?path=https%3A%2F%2Fgithub.com%2Fnrciist"><img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fnrciist&label=%E2%99%A1&labelColor=%23f0b354&countColor=%23f1f1f1&style=flat-square" /></a>
