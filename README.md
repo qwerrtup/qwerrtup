@@ -68,6 +68,12 @@ _____________________________________
 
 ______________________________________
 
+               Точа : Кеша у тя уебанские ноги фу
+                        Ч : 
+
+  <img src="https://github.com/qwerrtup/qwerrtup/blob/876eabca489690a00e99b53c5e3e1e8ba1a6ab76/ezgif.com-video-to-gif-converter%20(2).gif">
+</p>
+
 
 
 <p align="center">
