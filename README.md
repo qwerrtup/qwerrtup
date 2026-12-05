@@ -58,7 +58,7 @@ _____________________________________
 
 <img width="50" height="50" alt="tumblr_859232843389c0d12f58e34dfc055a84_4243c3a6_75" src="https://github.com/qwerrtup/qwerrtup/blob/0a9183e86929bb0b1b719f7ead6f7f2b8d3b58f9/5f4d83030f71305579757bbd63ed8fa4.gif"      />!! . 𝘩𝘸𝘢𝘯𝘨 𝘪𝘯 𝘩𝘰 [𝘴𝘲𝘶𝘪𝘥 𝘨𝘢𝘮𝘦]
 
-!! . 𝘴𝘰𝘭𝘥𝘪𝘦𝘳 𝘣𝘰𝘺 [𝘵𝘩𝘦 𝘣𝘰𝘺𝘴]
+ <img width="60" height="60" alt="tumblr_859232843389c0d12f58e34dfc055a84_4243c3a6_75" src="https://github.com/qwerrtup/qwerrtup/blob/39afb7db012f71d1bf4c956e5f1fbe0252b38f73/4cefc86de3c64ee74a5572bf7aaea46e.gif" />!! . 𝘴𝘰𝘭𝘥𝘪𝘦𝘳 𝘣𝘰𝘺 [𝘵𝘩𝘦 𝘣𝘰𝘺𝘴]
 
  <img width="50" height="50" alt="tumblr_859232843389c0d12f58e34dfc055a84_4243c3a6_75" src="https://github.com/qwerrtup/qwerrtup/blob/0e639b89bce90e7bae08d670254a17c27b614622/4c9c8aa1bc313220979ab4f264a70040.gif" />  !! . 𝘏𝘢𝘯𝘯𝘪𝘣𝘢𝘭 𝘓𝘦𝘤𝘵𝘦𝘳 [𝘩𝘢𝘯𝘯𝘪𝘣𝘢𝘭]
 
