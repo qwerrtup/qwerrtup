@@ -69,12 +69,6 @@ _____________________________________
 ______________________________________
 
 
-<p align="center">
-  <img width="400" height="400" alt="tumblr_859232843389c0d12f58e34dfc055a84_4243c3a6_75" src="https://github.com/qwerrtup/qwerrtup/blob/dda2c2afe2803e65fb8b4ee715c295d16cd48653/7897cd3e0d65f3661c65c9acc4325877.jpg" /><img width="400" height="400" alt="tumblr_859232843389c0d12f58e34dfc055a84_4243c3a6_75" src="https://github.com/qwerrtup/qwerrtup/blob/dda2c2afe2803e65fb8b4ee715c295d16cd48653/4bb140118d8fb17324ee594402f1dd01.jpg" />
-
-  
-
-
 
 <p align="center">
 <a href="https://visitorbadge.io//status?path=https%3A%2F%2Fgithub.com%2Fnrciist"><img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fnrciist&label=%E2%99%A1&labelColor=%23f0b354&countColor=%23f1f1f1&style=flat-square" /></a>
