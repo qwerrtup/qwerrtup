@@ -21,7 +21,7 @@ _______________________________________
 <img width="100" height="100" alt="tumblr_859232843389c0d12f58e34dfc055a84_4243c3a6_75" src="https://github.com/qwerrtup/qwerrtup/blob/d03d0eaec538d712b47c37c04674626e335faacd/5146ec5cb0052c79642df46d23c8a3c3.gif" />
 
 
-hi.!! My name is Kesha. I'm 15 years old and...I'm looking for friends!! I would be very happy to meet someone :3 I would like to preferably find friends in the Squid Game fandom :_ Please write me a private message. If I don't answer, I'm sleeping or busy. Always AFK. !!
+hi.!! My name is Tony. I'm 15 years old and...I'm looking for friends!! I would be very happy to meet someone :3 I would like to preferably find friends in the Squid Game fandom :_ Please write me a private message. If I don't answer, I'm sleeping or busy. Always AFK. !!
 
 
 ————————————————————————————————————
@@ -68,7 +68,7 @@ _____________________________________
 
 ______________________________________
 
-               Точа : Кеша у тя уебанские ногти фу отойди от меня
+               Точа : Тони у тя уебанские ногти фу отойди от меня
                         Йа : 
 
   <img src="https://github.com/qwerrtup/qwerrtup/blob/876eabca489690a00e99b53c5e3e1e8ba1a6ab76/ezgif.com-video-to-gif-converter%20(2).gif">
